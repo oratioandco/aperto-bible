@@ -3,7 +3,7 @@
 ## Project
 
 - **Name:** Aperto Bible (Aperto Bibel)
-- **License:** CC BY-SA 4.0
+- **License:** CC BY-ND 4.0 (translation text; commentary, audio, apparatus and app: all rights reserved)
 - **Format:** USFM 3.0
 - **Source Text:** Nestle-Aland Novum Testamentum Graece (NA28) for NT; Biblia Hebraica Stuttgartensia (BHS) for OT
 - **Translation Approach:** Dynamic equivalence with extensive footnoting

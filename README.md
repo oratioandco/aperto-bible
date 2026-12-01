@@ -1,6 +1,6 @@
 # Aperto Bible
 
-**An open-source Bible translation for everyone.**
+**An openly licensed Bible translation for everyone.**
 
 Aperto (Latin: "open") is a modern Bible translation project whose text is released under [CC BY-ND 4.0](LICENSE) — free to read, share, quote, and use, including commercially; attribution required; no modified versions. Our goal: make Scripture accessible, understandable, and alive — in every language, with cultural context built in.
 

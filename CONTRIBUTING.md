@@ -35,21 +35,13 @@ Our footnotes are the heart of Aperto. To improve one:
 - Keep explanations concise (1-3 sentences)
 - Cite sources where possible
 
-### 3. Add a New Language
+### 3. Review a Chapter
 
-To translate Luke chapter 1 into a new language:
+Human review of German, English, and Polish is still under way. If you read one of these languages well, open an [issue](https://github.com/oratioandco/aperto-bible/issues) naming the chapter and what you found, or send a pull request with the fix.
 
-1. Create a new directory under `texts/luke-01/{language-code}/`
-2. Use the template in `templates/usfm_templates/template_ab-de.usfm` as a starting point
-3. Follow the naming convention: `42LUK01_ab-{lang}.usfm`
-4. Maintain all USFM markers from the source text
-5. Translate footnotes too — cultural context matters in every language
+### 4. Other Languages and More Chapters
 
-### 4. Translate Additional Chapters
-
-1. Pick the next chapter that hasn't been translated yet
-2. Follow the same structure and markers as existing chapters
-3. Name the file: `42LUK{NN}_ab-{lang}.usfm` (zero-padded chapter number)
+The license does not allow third-party translations into other languages, and new chapters follow the project's translation method. Please contact us first through [Issues](https://github.com/oratioandco/aperto-bible/issues) or [translate.aperto.bible](https://translate.aperto.bible), so we can work together. Files follow the same layout and names as the existing chapters, for example `42LUK15_ab-en.usfm`.
 
 ## Translation Principles
 
@@ -77,7 +69,7 @@ See [STYLE-GUIDE.md](STYLE-GUIDE.md) for detailed translation guidelines.
 ## Pull Request Guidelines
 
 - **One chapter per PR** — Easier to review
-- **Clear title** — e.g. "DE: Fix Luke 5:8 translation" or "FR: Add Luke chapter 1"
+- **Clear title** — e.g. "DE: Fix Luke 5:8 translation" or "PL: Fix Luke 15:20 wording"
 - **Describe changes** — What changed and why
 - **Reference issues** — If applicable, link to the issue number
 
@@ -87,4 +79,4 @@ Be respectful. We're working on something that matters to people deeply. Disagre
 
 ## Questions?
 
-Open a [GitHub Discussion](https://github.com/oratioandco/aperto-bible/discussions) or [open an issue](https://github.com/oratioandco/aperto-bible/issues).
+[Open an issue](https://github.com/oratioandco/aperto-bible/issues).

@@ -29,7 +29,7 @@ You are **free to**:
 ### Two explicit supplementary permissions
 
 1. **Verbatim, unmodified audio recordings** of the text are expressly permitted.
-2. **Third-party translations of the text into other languages are not permitted** — Aperto is multilingual by design. If you would like your language covered, we would love to collaborate: [translate.aperto.bible](https://translate.aperto.bible) or [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions).
+2. **Third-party translations of the text into other languages are not permitted** — Aperto is multilingual by design. If you would like your language covered, we would love to collaborate: [translate.aperto.bible](https://translate.aperto.bible) or [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues).
 
 ### What about fair use?
 
@@ -48,7 +48,7 @@ This license does **not** affect fair use, fair dealing, or any other exceptions
 
 ### Want to do something not covered here?
 
-Contact us at [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions) to discuss licensing for specific use cases. We're open to granting additional permissions where it serves the mission.
+Contact us at [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues) to discuss licensing for specific use cases. We're open to granting additional permissions where it serves the mission.
 
 ---
 
@@ -68,7 +68,7 @@ Sie **dürfen**:
 ### Zwei ausdrückliche zusätzliche Erlaubnisse
 
 1. **Wortgetreue, unveränderte Audioaufnahmen** des Textes sind ausdrücklich erlaubt.
-2. **Übersetzungen des Textes in andere Sprachen durch Dritte sind nicht erlaubt** — Aperto ist von Grund auf mehrsprachig angelegt. Wer an einer Sprachfassung mitarbeiten möchte, ist herzlich eingeladen: [translate.aperto.bible](https://translate.aperto.bible) oder [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions).
+2. **Übersetzungen des Textes in andere Sprachen durch Dritte sind nicht erlaubt** — Aperto ist von Grund auf mehrsprachig angelegt. Wer an einer Sprachfassung mitarbeiten möchte, ist herzlich eingeladen: [translate.aperto.bible](https://translate.aperto.bible) oder [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues).
 
 ### Was ist mit dem Zitatrecht?
 
@@ -87,7 +87,7 @@ Diese Lizenz berührt **nicht** das Zitatrecht, die Fair-Use-Regelung oder ander
 
 ### Sie möchten etwas tun, das hier nicht abgedeckt ist?
 
-Kontaktieren Sie uns über [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions), um Lizenzen für spezifische Anwendungsfälle zu besprechen. Wir sind offen dafür, zusätzliche Erlaubnisse zu erteilen, wo es der Mission dient.
+Kontaktieren Sie uns über [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues), um Lizenzen für spezifische Anwendungsfälle zu besprechen. Wir sind offen dafür, zusätzliche Erlaubnisse zu erteilen, wo es der Mission dient.
 
 ---
 
@@ -107,7 +107,7 @@ Kontaktieren Sie uns über [GitHub Discussions](https://github.com/oratioandco/a
 ### Dwa wyraźne dodatkowe pozwolenia
 
 1. **Wierne, niezmienione nagrania audio** tekstu są wyraźnie dozwolone.
-2. **Przekłady tekstu na inne języki przez osoby trzecie nie są dozwolone** — Aperto jest wielojęzyczne z założenia. Jeśli chcesz pomóc przy wersji w swoim języku, serdecznie zapraszamy: [translate.aperto.bible](https://translate.aperto.bible) lub [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions).
+2. **Przekłady tekstu na inne języki przez osoby trzecie nie są dozwolone** — Aperto jest wielojęzyczne z założenia. Jeśli chcesz pomóc przy wersji w swoim języku, serdecznie zapraszamy: [translate.aperto.bible](https://translate.aperto.bible) lub [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues).
 
 ### A co z prawem cytatu?
 
@@ -126,7 +126,7 @@ Ta licencja **nie wpływa** na dozwolony użytek, prawo cytatu ani inne wyjątki
 
 ### Chcesz zrobić coś, co nie jest tu opisane?
 
-Skontaktuj się z nami przez [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions), aby omówić licencjonowanie dla konkretnych przypadków użycia. Jesteśmy otwarci na przyznanie dodatkowych uprawnień, tam gdzie służy to misji projektu.
+Skontaktuj się z nami przez [GitHub Issues](https://github.com/oratioandco/aperto-bible/issues), aby omówić licencjonowanie dla konkretnych przypadków użycia. Jesteśmy otwarci na przyznanie dodatkowych uprawnień, tam gdzie służy to misji projektu.
 
 ---
 

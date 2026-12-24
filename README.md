@@ -10,47 +10,48 @@ Aperto (Latin: "open") is a modern Bible translation project whose text is relea
 - **Woven-in amplifications** — Ancient readers understood things modern readers miss: social codes, power dynamics, religious rituals, everyday assumptions. Aperto weaves brief contextual clues directly into the text (marked in *italics*), so you don't need a commentary to follow what's happening — you get it as you read.
 - **Footnotes that explain, not just reference** — Every translation decision is documented inline. Cultural context, textual variants, apologetic notes, and reader helps are woven into the text via USFM footnotes.
 - **Chapter-by-chapter structure** — Each chapter is its own file. Small diffs, easy reviews, accessible contributions.
-- **31 languages from day one** — Full Luke in German, English, and Polish. Luke chapter 1 in 28 additional languages — a showcase and an invitation to help expand.
-- **AI-assisted, human-governed** — We use AI tools for drafting, but every text goes through review. Pull requests welcome.
+- **Three languages, read side by side** — German, English, and Polish, with the same passages in each.
+- **AI-assisted, human-governed** — AI tools draft the text and automated checks run on it. Human review of all three languages is still under way, so treat every chapter as a draft. Pull requests welcome.
 
 ## Current Coverage
 
-### Full Coverage
+This is an early selection, not a complete book yet. Six chapters exist, each in German, English, and Polish (18 USFM files):
 
-| Book | Languages |
-|------|-----------|
-| **Luke (Lukas)** | 🇩🇪 German (24 ch.), 🇬🇧 English (24 ch.), 🇵🇱 Polish (24 ch.) |
-| **Psalms** | 🇩🇪 German (Ps 1–8, 23), 🇬🇧 English (Ps 1–8, 23), 🇵🇱 Polish (Ps 1–8, 23) |
+| Book | Folder | Chapters | Languages |
+|------|--------|----------|-----------|
+| Luke (Lukas) | 42-LUK | 1, 15 | de, en, pl |
+| Acts (Apostelgeschichte) | 44-ACT | 17 | de, en, pl |
+| Psalms | 19-PSA | 23, 137, 139 | de, en, pl |
 
-### Luke Chapter 1 — 28 Additional Languages (Showcase)
+More chapters and languages are planned. They are not in this repository yet.
 
-These single-chapter translations demonstrate what's possible. We invite native speakers to review, improve, and expand them into full books.
+## Review Status
 
-Arabic, Bulgarian, Catalan, Czech, Danish, Greek, Spanish, Estonian, Finnish, French, Irish, Croatian, Hungarian, Italian, Lithuanian, Latvian, Maltese, Norwegian (Bokmål), Dutch, Portuguese, Romanian, Russian, Slovak, Slovenian, Albanian, Swedish, Turkish, Ukrainian
+- AI tools produce the first draft.
+- Automated checks run on the files (`scripts/validate.sh`, `scripts/check-docs.sh`).
+- Human review of all three languages is still under way and not finished. Do not treat any chapter here as fully reviewed.
 
 ## Repository Structure
 
 ```
 aperto-bible/
 ├── texts/
-│   ├── de/                  ← German (full Luke + Psalms)
-│   │   ├── 42-LUK/          ← Luke (24 chapters)
-│   │   └── 19-PSA/          ← Psalms 1–8, 23
-│   ├── en/                  ← English (full Luke + Psalms)
-│   │   ├── 42-LUK/
-│   │   └── 19-PSA/
-│   ├── pl/                  ← Polish (full Luke + Psalms)
-│   │   ├── 42-LUK/
-│   │   └── 19-PSA/
-│   ├── ar/42-LUK/           ← Arabic (Luke 1)
-│   ├── bg/42-LUK/           ← Bulgarian (Luke 1)
-│   └── ...                  ← 25 more languages (Luke 1 showcase)
+│   ├── de/                  ← German
+│   │   ├── 19-PSA/          ← Psalms 23, 137, 139
+│   │   ├── 42-LUK/          ← Luke 1, 15
+│   │   └── 44-ACT/          ← Acts 17
+│   ├── en/                  ← English (same layout)
+│   └── pl/                  ← Polish (same layout)
 ├── scripts/
 │   ├── merge-to-book.sh     ← Merge chapters into single-book USFM
-│   └── validate.sh          ← USFM syntax validation
+│   ├── usfm2md.py           ← Generate Markdown from USFM
+│   ├── validate.sh          ← USFM syntax validation
+│   └── check-docs.sh        ← Check that these docs match the files
 ├── .github/workflows/       ← CI validation on PRs
 └── metadata/                ← Book metadata and translation info
 ```
+
+Each chapter has a `.usfm` file and a generated `.md` file next to it. The folders `context/`, `findings/`, and `versions/` hold supporting data per language.
 
 ## File Naming Convention
 
@@ -60,7 +61,7 @@ aperto-bible/
 
 Examples:
 - `42LUK01_ab-de.usfm` — Luke chapter 1, German
-- `42LUK24_ab-en.usfm` — Luke chapter 24, English
+- `42LUK15_ab-en.usfm` — Luke chapter 15, English
 - `19PSA023_ab-de.usfm` — Psalm 23, German
 
 ## USFM Format
@@ -84,9 +85,8 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 **Ways to contribute:**
 - 🐛 **Fix a translation** — Spot an error? Open a PR.
 - 📝 **Improve a footnote** — Add cultural context, clarify a decision.
-- 🌍 **Add a language** — Translate Luke 1 into a new language.
-- 📖 **Expand a showcase language** — Pick a language with only Luke 1 and translate more chapters.
-- 📖 **Expand coverage** — Help translate more chapters or books.
+- 🔍 **Review a chapter** — Native readers of German, English, or Polish are especially welcome.
+- 🌍 **Other languages and more chapters** — Third-party translations are not permitted under the license, so please contact us first through [Issues](https://github.com/oratioandco/aperto-bible/issues) or [translate.aperto.bible](https://translate.aperto.bible).
 
 ## Quick Start
 
@@ -120,8 +120,7 @@ See [LEGAL.md](LEGAL.md) for plain-language explanations in English, German, and
 ## Links
 
 - 🌐 [aperto.bible](https://aperto.bible) — Project website
-- 💬 [GitHub Discussions](https://github.com/oratioandco/aperto-bible/discussions) — Questions and conversation
-- 🐛 [Open an Issue](https://github.com/oratioandco/aperto-bible/issues) — Bug reports and suggestions
+- 🐛 [Issues](https://github.com/oratioandco/aperto-bible/issues) — Questions, bug reports, suggestions, and license requests
 
 ---
 

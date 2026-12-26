@@ -182,8 +182,8 @@
     "21": [
       {
         "term": "na28_shorter_text_v21",
-        "rendering": "Speech ends mid-sentence at 'Ich verdiene es nicht mehr, dein Sohn zu heißen –' (em-dash); 'Nimm mich auf wie einen deiner Tagelöhner' is NOT spoken; the father interrupts, signalled by the em-dash and the bracketed narrator-line 'Weiter kam er nicht.' opening v.22.",
-        "tradeOff": "Trades the longer manuscript tradition (the scribal harmonization that completes the rehearsed speech) for the older witnesses (P75, ℵ, B) that NA28 follows; the gap IS the theological point — the father will not let the son finish renouncing sonship, and only the shorter text carries this.",
+        "rendering": "Speech ends mid-sentence at 'Ich verdiene es nicht mehr, dein Sohn zu heißen –' (em-dash); 'Nimm mich auf wie einen deiner Tagelöhner' is NOT spoken; the break is marked by the punctuation and the narrator-line 'Weiter kam er nicht.' opening v.22. The text does not say why he stops; the footnote gives the father's interruption as one reading.",
+        "tradeOff": "Trades the longer reading, which important old manuscripts including ℵ and B have, for the shorter text of NA28. Metzger (Textual Commentary, 15.21 {B}): the Committee thought it more probable that scribes added the line from v.19 than that it was omitted. The cost: the choice rests on that judgement, not on the older witnesses.",
         "confidence": 5
       }
     ],
@@ -224,7 +224,7 @@
       },
       {
         "term": "nekros_en_kai_anezesen",
-        "rendering": "'war tot und lebt wieder' — STARK, no softening; resurrection vocabulary (ἀνέζησεν is LXX resurrection language); identical wording at v.24 and v.32 to carry the structural echo.",
+        "rendering": "'war tot und lebt wieder' — STARK, no softening; resurrection vocabulary (ἀνέζησεν, 'come back to life', BDAG); identical wording at v.24 and v.32 to carry the structural echo.",
         "tradeOff": "Trades the centuries-old softening 'war wie tot' (which downgrades the Greek to simile) for the stark resurrection language the Greek actually uses; the cost is a metaphysically loaded sentence in a parable, the gain is that the Ezekiel 37 / Jeremiah 31 echoes the footnote names actually land.",
         "confidence": 5
       }

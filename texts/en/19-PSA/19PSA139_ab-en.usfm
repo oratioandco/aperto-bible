@@ -1,4 +1,4 @@
-\id PSA - Aperto Bible (English) v4.5.0 (2026-06-04)
+\id PSA - Aperto Bible (English) v4.5.1 (2026-12-26)
 \usfm 3.0
 \ide UTF-8
 \h Psalms
@@ -11,7 +11,7 @@
 
 \s1 Behind and Before
 
-\d For the leader. A psalm of David.\f + \fr 139:0 \fk KULTUR \fq Of David \ft The Hebrew superscription says only: *For the leader. Of David. A psalm.* — three notes that place the poem inside the Davidic collection of the Psalter's closing book (Psalms 138–145), the last group of "of David" prayers before the final Hallel. Most commentators no longer take *of David* as authorship in a modern sense; the poem's Aramaic-coloured vocabulary and its dense kinship with Job point to a much later compositional moment. The Greek Septuagint expanded the heading with *of Zechariah, in the dispersion* — a later inner-Greek inference from the long flight-poem of verses 7–12 — which Aperto does not import. What remains is the simplest signal: this psalm belongs to the *David* tradition of the personal prayer — the named, exposed first-person voice that the Psalter has been training across one hundred and thirty-eight chapters before it arrives here.\f*
+\d For the leader. A psalm of David.\f + \fr 139:0 \fk KULTUR \fq Of David \ft The Hebrew superscription says only: *For the leader. Of David. A psalm.* — three notes that place the poem inside the Davidic collection of the Psalter's closing book (Psalms 138–145), the last group of "of David" prayers before the final Hallel. Most commentators no longer take *of David* as authorship in a modern sense; the poem's Aramaic-coloured vocabulary and its dense kinship with Job point to a much later compositional moment. One manuscript of the Greek Septuagint expands the heading with *of Zechariah, in the dispersion*. That looks like an inference from the long flight-poem of verses 7–12, and Aperto does not import it. What remains is the simplest signal: this psalm belongs to the *David* tradition of the personal prayer — the named, exposed first-person voice that the Psalter has been training across one hundred and thirty-eight chapters before it arrives here.\f*
 
 \b
 \q1

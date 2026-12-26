@@ -329,7 +329,7 @@
       {
         "term": "agnosto_theo_singular",
         "rendering": "HARM: keep the inscription singular — 'Einem unbekannten Gott' — quoted in single guillemets; the surface text names the engraved stone explicitly so the inscription character is felt. KULTUR footnote names the Athenian hedging piety and Paul's acknowledgment-and-redirection.",
-        "tradeOff": "We refuse to pluralise the inscription (some manuscripts and reception lean that way) so Paul's rhetorical move — singularising the many altars — works as he meant it; the cost is a textual-critical commitment defended only in the footnote.",
+        "tradeOff": "We refuse to pluralise the inscription (reception leans that way) so Paul's rhetorical move — singularising the many altars — works as he meant it; the cost is a choice defended only in the footnote.",
         "confidence": 5
       },
       {
@@ -370,8 +370,8 @@
     "26": [
       {
         "term": "ex_henos",
-        "rendering": "HARM: render the ECM 2017 reading as 'aus einem Einzigen.' TEXT footnote names the variant ('aus einem Blut') and the American slavery/abolition reception history.",
-        "tradeOff": "We absolutely reject 'aus einem Mann' (which appears in no Greek manuscript and has carried its own ideological weight); the cost is a slight strangeness of phrasing, the gain a defensible textual-critical decision that refuses both the patriarchal and racial mis-readings.",
+        "rendering": "HARM: render the shorter reading (Metzger, 17.26) as 'aus einem Einzigen.' TEXT footnote names the variant ('aus einem Blut') and the American slavery/abolition reception history.",
+        "tradeOff": "We absolutely reject 'aus einem Mann' (an interpretation; neither reading has the word, and it has carried its own ideological weight); the cost is a slight strangeness of phrasing, the gain a defensible textual-critical decision that refuses both the patriarchal and racial mis-readings.",
         "confidence": 5,
         "filtersFailed": [
           "avoid_christianese"
@@ -500,8 +500,8 @@
       },
       {
         "term": "gyne_onomati_damaris",
-        "rendering": "HARM: render as 'eine Frau namens Damaris' — coordinate, equal with Dionysius, never subordinated. HARM footnote names her recovery and the Western-text erasure as textual injustice.",
-        "tradeOff": "We refuse any grammatical move that would subordinate Damaris to Dionysius (some translations have done so following the Western text); the cost is a slightly heavier coordinating construction, the gain restoration of the only named woman convert at Athens.",
+        "rendering": "HARM: render as 'eine Frau namens Damaris' — coordinate, equal with Dionysius, never subordinated. HARM footnote names her recovery and her absence from one manuscript, Codex Bezae, where Metzger (17.34) thinks an accident more likely than intent.",
+        "tradeOff": "We refuse any grammatical move that would subordinate Damaris to Dionysius; the cost is a slightly heavier coordinating construction, the gain restoration of the only named woman convert at Athens.",
         "confidence": 5,
         "filtersFailed": [
           "avoid_christianese"

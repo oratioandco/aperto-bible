@@ -30,14 +30,14 @@
           "title": "Mary Says Yes",
           "verse_start": 26,
           "verse_end": 38,
-          "content_hash": "sha256:a610609707b4526606d4532994afd87777c6c931a0df7fd00b410a90264c6051"
+          "content_hash": "sha256:0b4b55037b242668f482125b8b86e8c25e232a8ae5077e35b83b0b04b5731b12"
         },
         {
           "pericope_id": "luke_01_visitation",
           "title": "Two Women, Two Miracles",
           "verse_start": 39,
           "verse_end": 45,
-          "content_hash": "sha256:ec62230a7e41d316f668e761057ef692c370a084a734b02f27fd50529226fd09"
+          "content_hash": "sha256:93053c859a1d57bad888c1e28e00d5770541a60cc838f8b34303ffd264d54d7f"
         },
         {
           "pericope_id": "luke_01_magnificat",

@@ -376,8 +376,8 @@
     "26": [
       {
         "term": "ex_henos",
-        "rendering": "Rendered 'From one' — ECM 2017 reading kept. NEVER 'from one man' (not in any Greek text). Footnoted with the 'from one blood' variant and the American reception history.",
-        "tradeOff": "We give up the familiar English-Christian 'from one man' that has no Greek manuscript support; we gain fidelity to the text Luke wrote, and we surface the manuscript history and the bitter American reception in the footnote.",
+        "rendering": "Rendered 'From one' — the shorter reading kept (Metzger, 17.26). NEVER 'from one man' (an interpretation; neither reading has the word). Footnoted with the 'from one blood' variant and the American reception history.",
+        "tradeOff": "We give up the familiar English-Christian 'from one man', which is an interpretation; we gain fidelity to the shorter reading, and we surface the manuscript history and the bitter American reception in the footnote.",
         "confidence": 5
       },
       {
@@ -494,8 +494,8 @@
       },
       {
         "term": "gynē_onomati_damaris",
-        "rendering": "Rendered 'a woman named Damaris' — coordinate and equal with Dionysius, never subordinated. Footnoted on her recovery and the Western-text erasure as textual injustice.",
-        "tradeOff": "We give up syntactic options that would relegate her to a trailing clause; we gain the grammatical equality Luke gives her, and we surface in the footnote the manuscript tradition that tried to erase her.",
+        "rendering": "Rendered 'a woman named Damaris' — coordinate and equal with Dionysius, never subordinated. Footnoted on her recovery and her absence from one manuscript, Codex Bezae, where Metzger (17.34) thinks an accident more likely than intent.",
+        "tradeOff": "We give up syntactic options that would relegate her to a trailing clause; we gain the grammatical equality Luke gives her, and we surface in the footnote how she has been read out of the scene.",
         "confidence": 5,
         "filtersFailed": [
           "warsaw"

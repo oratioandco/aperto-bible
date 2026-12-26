@@ -370,8 +370,8 @@
     "26": [
       {
         "term": "ex_henos",
-        "rendering": "'Z jednego' — ECM 2017 reading preserved. §F binding: NEVER 'z jednego człowieka' (not in any Greek text). TEXT footnote names the variant ('z jednej krwi') and the reception history.",
-        "tradeOff": "We trade the smoother but exegetically-invented 'z jednego człowieka' for the ambiguous 'Z jednego'; the indeterminacy is the cost of textual honesty and the footnote carries the reception-history that this verse was weaponized in both directions.",
+        "rendering": "'Z jednego' — the shorter reading preserved (Metzger, 17.26). §F binding: NEVER 'z jednego człowieka' (an interpretation; neither reading has the word). TEXT footnote names the variant ('z jednej krwi') and the reception history.",
+        "tradeOff": "We trade the smoother but interpretive 'z jednego człowieka' for the ambiguous 'Z jednego'; the indeterminacy is the cost of textual honesty and the footnote carries the reception-history that this verse was weaponized in both directions.",
         "confidence": 5
       },
       {
@@ -488,8 +488,8 @@
       },
       {
         "term": "gyne_onomati_damaris",
-        "rendering": "'oraz kobieta o imieniu Damaris' — coordinate construction, grammatically equal with Dionysius. §F binding: NEVER subordinated. HARM footnote on the Western-text erasure as textual injustice and the recovery of her name in Polish feminist Catholic scholarship.",
-        "tradeOff": "We trade the more compact 'i Damaris' for the explicit 'oraz kobieta o imieniu' to defeat the long history of subordinating or erasing her presence; the footnote names the Western-text manuscript family that struck her out and the contemporary recovery.",
+        "rendering": "'oraz kobieta o imieniu Damaris' — coordinate construction, grammatically equal with Dionysius. §F binding: NEVER subordinated. HARM footnote on her absence from one manuscript, Codex Bezae (Metzger, 17.34, thinks an accident more likely than intent), and the recovery of her name in Polish feminist Catholic scholarship.",
+        "tradeOff": "We trade the more compact 'i Damaris' for the explicit 'oraz kobieta o imieniu' to defeat the long history of subordinating or erasing her presence; the footnote names the one manuscript in which she is missing and the contemporary recovery.",
         "confidence": 5
       }
     ]

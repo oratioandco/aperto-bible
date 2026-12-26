@@ -170,8 +170,8 @@
     "21": [
       {
         "term": "na28_shorter_text",
-        "rendering": "Followed NA28's shorter reading (P75, ℵ, B): the son does not finish his rehearsed speech. The surface ends with an em dash after 'już nie jestem godzien –', and 'potraktuj mnie jak jednego z najemników' is omitted; the typography carries the interruption.",
-        "tradeOff": "Traded harmonisation with v.19 (and the comfort of a complete sentence) for fidelity to the critical text and the theologically central point that grace pre-empts the full confession; some readers will notice the missing clause and the footnote owns the choice.",
+        "rendering": "Followed NA28's shorter reading: the son does not finish his rehearsed speech. The surface ends with an ellipsis after 'Już nie zasługuję…', and the request from v.19 is omitted. The longer line is in important old manuscripts including ℵ and B; Metzger (Textual Commentary, 15.21 {B}) reports that the Committee thought it more probably added from v.19.",
+        "tradeOff": "Traded harmonisation with v.19 (and the comfort of a complete sentence) for fidelity to the critical text. Luke does not say why the request is missing; the footnote gives the father's interruption as one reading. Some readers will notice the missing clause and the footnote owns the choice.",
         "confidence": 5
       }
     ],

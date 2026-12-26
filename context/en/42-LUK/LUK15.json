@@ -21,7 +21,7 @@
       {
         "term": "muttered",
         "rendering": "Rendered διεγόγγυζον as 'muttered to one another', intensifying the verb to a communal, persistent grumbling rather than a single act of complaint. Imperfect aspect retained as ongoing.",
-        "tradeOff": "'Muttered to one another' is warmer-sounding than the LXX Numbers-14 echo of grumbling-against-Moses; readers who catch the OT echo via footnote will get it, others will read it as ordinary social muttering.",
+        "tradeOff": "'Muttered to one another' is warmer-sounding than the LXX echo of Israel's grumbling in the wilderness (Exodus 16); readers who catch the OT echo via footnote will get it, others will read it as ordinary social muttering.",
         "confidence": 5
       },
       {
@@ -96,7 +96,7 @@
     "9": [
       {
         "term": "women_she_knows",
-        "rendering": "Rendered τὰς φίλας καὶ γείτονας as 'the women she knows' — preserving the unambiguous feminine plural that all major witnesses agree on. The footnote explains the structural parallel to the male shepherd's network and names this as the explicit female celebration circle.",
+        "rendering": "Rendered τὰς φίλας καὶ γείτονας as 'the women she knows' — preserving the unambiguous feminine plural. The footnote explains the structural parallel to the male shepherd's network and names this as the explicit female celebration circle.",
         "tradeOff": "'The women she knows' is a paraphrase that loses the formal symmetry of 'her women friends and her women neighbours' but gains naturalness in English. Preserving the feminine is non-negotiable; the exact phrasing was the tradeable axis.",
         "confidence": 5
       },
@@ -157,7 +157,7 @@
       {
         "term": "compassion_seized",
         "rendering": "Rendered ἐσπλαγχνίσθη as 'Compassion seized him' — visceral, with the σπλάγχνα (gut/intestines) etymology carried in the added gloss '— the kind you feel in your body before your mind has caught up —'. Refused 'felt sorry' and 'felt compassion' as too cool.",
-        "tradeOff": "'Compassion seized him' personifies the emotion and reads more dramatic than the flat passive Greek; the gain is the bodily, involuntary force the verb actually names. The footnote anchors the Jer 31:20 LXX echo for readers who want it.",
+        "tradeOff": "'Compassion seized him' personifies the emotion and reads more dramatic than the flat passive Greek; the gain is the bodily, involuntary force the verb actually names. The footnote anchors the Jer 31:20 echo for readers who want it.",
         "confidence": 5
       },
       {
@@ -176,8 +176,8 @@
     "21": [
       {
         "term": "na28_shorter_text",
-        "rendering": "Followed the NA28 shorter text: the son's speech stops at 'I am no longer worthy to be called your son —' with an em-dash and the added line 'He never finished.' The 'make me one of your hired hands' line from the rehearsal (vv.18–19) is deliberately omitted. The footnote explains the textual decision and its theological point: grace acts before repentance is finished.",
-        "tradeOff": "Diverges from the KJV/TR tradition that harmonised the speech; readers raised on the longer text may feel the omission. The compensating gain is the parable's actual claim — the father interrupts — which the longer text obscures.",
+        "rendering": "Followed the NA28 shorter text: the son's speech stops at 'I am no longer worthy to be called your son —' with an em-dash and the added line 'He never finished.' The 'make me one of your hired hands' line from the rehearsal (vv.18–19) is deliberately omitted. The footnote explains the textual decision: ℵ and B have the longer line, but Metzger (Textual Commentary, 15.21 {B}) reports that the Committee thought it more probably added from v.19. It gives the father's interruption as one reading.",
+        "tradeOff": "Diverges from the KJV/TR tradition that harmonised the speech; readers raised on the longer text may feel the omission. The compensating gain is a gap the reader can notice: the request is never made, and Luke does not say why.",
         "confidence": 5
       }
     ],
@@ -213,7 +213,7 @@
       {
         "term": "dead_and_alive_again",
         "rendering": "Rendered νεκρὸς ἦν καὶ ἀνέζησεν as 'was dead and is alive again'. STARK. Refused the softening 'was as good as dead'. The KONTEXT footnote names ἀναζάω as resurrection vocabulary and the Ezekiel 37 / N.T. Wright exile-and-return frame.",
-        "tradeOff": "Reads more theologically charged than 'was as good as dead'; some readers may hear it as overstatement about a son who never literally died. The gain is the resurrection vocabulary the Greek actually uses, which the parallel at v.32 repeats word-for-word.",
+        "tradeOff": "Reads more theologically charged than 'was as good as dead'; some readers may hear it as overstatement about a son who never literally died. The gain is the resurrection vocabulary the Greek actually uses, which the parallel at v.32 repeats almost word for word.",
         "confidence": 5
       },
       {

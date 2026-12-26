@@ -30,7 +30,7 @@
           "title": "Die Ankündigung der Geburt Jesu",
           "verse_start": 26,
           "verse_end": 38,
-          "content_hash": "sha256:be891e9c2b2bdb7d18bd9145adb4ce81b4fb0f0aa4bd278bc310780614078d99"
+          "content_hash": "sha256:25fa609e38ed8e19591392afb96250c293a9a26870892810ed213e0c0f7654fd"
         },
         {
           "pericope_id": "luke_01_visitation",
@@ -58,7 +58,7 @@
           "title": "Das Lied des Zacharias",
           "verse_start": 67,
           "verse_end": 79,
-          "content_hash": "sha256:672b4c98cacbd758c6bfe043d15f868b5a0af553a065ebd4e9ffe735bdcb6298"
+          "content_hash": "sha256:ab152fafa89d6ff4d7095bd784f72f588d0d52f6e3f83281b3c2d091ce8b5b30"
         },
         {
           "pericope_id": "luke_01_coda",

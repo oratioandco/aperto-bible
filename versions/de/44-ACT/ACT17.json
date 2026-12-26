@@ -4,11 +4,11 @@
   "lang": "AB-DE",
   "versions": [
     {
-      "id": "4334ba76bc0b",
-      "label": "2026-06-24 — publish: 3 added, 30 updated",
-      "date": "2026-06-24T15:12:52Z",
-      "source_usfm_version": "v4.6.1",
-      "aperto_bible_sha": "4334ba76bc0bda4d2892c2493491b90a7f2d58bb",
+      "id": "c583bb73b52f",
+      "label": "2026-12-26 — publish: 37 updated",
+      "date": "2026-12-26T17:12:50Z",
+      "source_usfm_version": "v4.6.2",
+      "aperto_bible_sha": "c583bb73b52f69c665cf62196185ac8b22af9470",
       "current": true,
       "passages": [
         {
@@ -38,6 +38,40 @@
           "verse_start": 22,
           "verse_end": 34,
           "content_hash": "sha256:8d8806db386b2e2134d21d7c0ff80cc9a6089680e3b4c1f41ac27d624ff54f84"
+        }
+      ]
+    },
+    {
+      "id": "4334ba76bc0b",
+      "label": "2026-06-24 — publish: 3 added, 30 updated",
+      "date": "2026-06-24T15:12:52Z",
+      "source_usfm_version": "v4.6.1",
+      "aperto_bible_sha": "4334ba76bc0bda4d2892c2493491b90a7f2d58bb",
+      "current": false,
+      "passages": [
+        {
+          "pericope_id": "acts_17_thessalonica_beroea",
+          "title": "Aufruhr in Thessalonich",
+          "verse_start": 1,
+          "verse_end": 9
+        },
+        {
+          "pericope_id": "acts_17_ii_beroea",
+          "title": "Beröa: Tag für Tag die Schriften",
+          "verse_start": 10,
+          "verse_end": 15
+        },
+        {
+          "pericope_id": "acts_17_athens_agora_frame",
+          "title": "Paulus in Athen",
+          "verse_start": 16,
+          "verse_end": 21
+        },
+        {
+          "pericope_id": "acts_17_areopagus_speech",
+          "title": "Die Rede auf dem Areopag",
+          "verse_start": 22,
+          "verse_end": 34
         }
       ]
     },

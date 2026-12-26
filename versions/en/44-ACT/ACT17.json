@@ -4,11 +4,11 @@
   "lang": "AB-EN",
   "versions": [
     {
-      "id": "4334ba76bc0b",
-      "label": "2026-06-24 — publish: 3 added, 30 updated",
-      "date": "2026-06-24T15:12:52Z",
-      "source_usfm_version": "v4.7.3",
-      "aperto_bible_sha": "4334ba76bc0bda4d2892c2493491b90a7f2d58bb",
+      "id": "c583bb73b52f",
+      "label": "2026-12-26 — publish: 37 updated",
+      "date": "2026-12-26T17:12:50Z",
+      "source_usfm_version": "v4.7.4",
+      "aperto_bible_sha": "c583bb73b52f69c665cf62196185ac8b22af9470",
       "current": true,
       "passages": [
         {
@@ -38,6 +38,40 @@
           "verse_start": 22,
           "verse_end": 34,
           "content_hash": "sha256:f8bf3b13e12e0ebe59575d8bb29f7b0620871d87ef27bff7cfb32acea0bf687e"
+        }
+      ]
+    },
+    {
+      "id": "4334ba76bc0b",
+      "label": "2026-06-24 — publish: 3 added, 30 updated",
+      "date": "2026-06-24T15:12:52Z",
+      "source_usfm_version": "v4.7.3",
+      "aperto_bible_sha": "4334ba76bc0bda4d2892c2493491b90a7f2d58bb",
+      "current": false,
+      "passages": [
+        {
+          "pericope_id": "acts_17_thessalonica_beroea",
+          "title": "Uproar in Thessalonica",
+          "verse_start": 1,
+          "verse_end": 9
+        },
+        {
+          "pericope_id": "acts_17_ii_beroea",
+          "title": "Beroea: A People Who Examined Day by Day",
+          "verse_start": 10,
+          "verse_end": 15
+        },
+        {
+          "pericope_id": "acts_17_athens_agora_frame",
+          "title": "Paul in Athens",
+          "verse_start": 16,
+          "verse_end": 21
+        },
+        {
+          "pericope_id": "acts_17_areopagus_speech",
+          "title": "The Speech on the Areopagus",
+          "verse_start": 22,
+          "verse_end": 34
         }
       ]
     },

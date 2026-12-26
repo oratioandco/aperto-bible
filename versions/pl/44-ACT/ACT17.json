@@ -4,11 +4,11 @@
   "lang": "AB-PL",
   "versions": [
     {
-      "id": "49c1d8267375",
-      "label": "2026-06-22 — publish: 9 updated",
-      "date": "2026-06-22T18:50:54Z",
-      "source_usfm_version": "v4.6.3",
-      "aperto_bible_sha": "49c1d8267375f79661b3c789cb896c1e95aa913e",
+      "id": "c583bb73b52f",
+      "label": "2026-12-26 — publish: 37 updated",
+      "date": "2026-12-26T17:12:50Z",
+      "source_usfm_version": "v4.6.4",
+      "aperto_bible_sha": "c583bb73b52f69c665cf62196185ac8b22af9470",
       "current": true,
       "passages": [
         {
@@ -38,6 +38,40 @@
           "verse_start": 22,
           "verse_end": 34,
           "content_hash": "sha256:0a326b8797ef5de26fb6a0bc39181a9d29840f7817bf11784514a57c813e4424"
+        }
+      ]
+    },
+    {
+      "id": "49c1d8267375",
+      "label": "2026-06-22 — publish: 9 updated",
+      "date": "2026-06-22T18:50:54Z",
+      "source_usfm_version": "v4.6.3",
+      "aperto_bible_sha": "49c1d8267375f79661b3c789cb896c1e95aa913e",
+      "current": false,
+      "passages": [
+        {
+          "pericope_id": "acts_17_thessalonica_beroea",
+          "title": "Wrzawa w Tesalonice",
+          "verse_start": 1,
+          "verse_end": 9
+        },
+        {
+          "pericope_id": "acts_17_ii_beroea",
+          "title": "Berea: dzień w dzień przy Pismach",
+          "verse_start": 10,
+          "verse_end": 15
+        },
+        {
+          "pericope_id": "acts_17_athens_agora_frame",
+          "title": "Paweł w Atenach",
+          "verse_start": 16,
+          "verse_end": 21
+        },
+        {
+          "pericope_id": "acts_17_areopagus_speech",
+          "title": "Mowa na Areopagu",
+          "verse_start": 22,
+          "verse_end": 34
         }
       ]
     },

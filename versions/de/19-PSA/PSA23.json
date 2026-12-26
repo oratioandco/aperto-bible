@@ -4,11 +4,11 @@
   "lang": "AB-DE",
   "versions": [
     {
-      "id": "39378018820a",
-      "label": "2026-09-10 — publish: 20 updated",
-      "date": "2026-09-10T08:27:45Z",
-      "source_usfm_version": "v5.0.5",
-      "aperto_bible_sha": "39378018820acec9dd65f8b033145a8cf22adfde",
+      "id": "c583bb73b52f",
+      "label": "2026-12-26 — publish: 37 updated",
+      "date": "2026-12-26T17:12:50Z",
+      "source_usfm_version": "v5.0.6",
+      "aperto_bible_sha": "c583bb73b52f69c665cf62196185ac8b22af9470",
       "current": true,
       "passages": [
         {
@@ -17,6 +17,22 @@
           "verse_start": 1,
           "verse_end": 6,
           "content_hash": "sha256:1ce93e3cc7fda1c811457454289b889cd150a48e1e92118dbcba8de62ffed806"
+        }
+      ]
+    },
+    {
+      "id": "39378018820a",
+      "label": "2026-09-10 — publish: 20 updated",
+      "date": "2026-09-10T08:27:45Z",
+      "source_usfm_version": "v5.0.5",
+      "aperto_bible_sha": "39378018820acec9dd65f8b033145a8cf22adfde",
+      "current": false,
+      "passages": [
+        {
+          "pericope_id": "psalms_23_001",
+          "title": "Psalms 23",
+          "verse_start": 1,
+          "verse_end": 6
         }
       ]
     },
